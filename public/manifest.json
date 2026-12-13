@@ -1,0 +1,55 @@
+{
+  "name": "Juice WRLD API",
+  "short_name": "JW API",
+  "description": "Comprehensive Juice WRLD music database with over 2,700 songs, unreleased tracks, and comprehensive discography. Stream music and explore files through our powerful API and web interface.",
+  "start_url": "/",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#ffffff",
+  "theme_color": "#1976d2",
+  "icons": [
+    {
+      "src": "icons/icon-128x128.png",
+      "sizes": "128x128",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icons/icon-192x192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icons/icon-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ],
+  "categories": ["music", "entertainment"],
+  "screenshots": [],
+  "shortcuts": [
+    {
+      "name": "Browse Songs",
+      "short_name": "Songs",
+      "description": "Browse the complete Juice WRLD discography",
+      "url": "/songs",
+      "icons": [{ "src": "icons/icon-192x192.png", "sizes": "192x192" }]
+    },
+    {
+      "name": "View Stats",
+      "short_name": "Stats",
+      "description": "View catalog statistics and distribution",
+      "url": "/stats",
+      "icons": [{ "src": "icons/icon-192x192.png", "sizes": "192x192" }]
+    },
+    {
+      "name": "Player",
+      "short_name": "Player",
+      "description": "Stream Juice WRLD songs",
+      "url": "/player",
+      "icons": [{ "src": "icons/icon-192x192.png", "sizes": "192x192" }]
+    }
+  ]
+}
