@@ -179,4 +179,4 @@ Not affiliated with Juice WRLD's estate or label.
 
 - [Original API](https://juicewrldapi.com)
 - [API Documentation](https://juicewrldapi.com/api-docs)
-- [Report Issues](https://github.com/yourusername/juicewrld-cloudflare/issues)
+- [Report Issues](https://github.com/yourusername/juicewrld-cloudflare/issues)# Cloudflare Pages deploy trigger
